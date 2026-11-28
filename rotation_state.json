@@ -1,10 +1,10 @@
 {
   "category_last_used": {
     "akhlaq": "akhlaq-024",
-    "dhikr": "dhikr-015",
+    "dhikr": "dhikr-001",
     "dua": "dua-003"
   },
-  "last_batch_date": "2026-11-28",
+  "last_batch_date": "2026-11-29",
   "notes": "Each daily batch = 1 dhikr + 1 akhlaq + 1 dua, cycling sequentially within each category in bank order. Never repeat an entry until its category has fully cycled.",
   "used_ids": [
     "dua-001",
@@ -19,35 +19,21 @@
     "akhlaq-009",
     "akhlaq-010",
     "akhlaq-011",
-    "dhikr-001",
     "akhlaq-012",
-    "dhikr-002",
     "akhlaq-013",
-    "dhikr-003",
     "akhlaq-014",
-    "dhikr-004",
     "akhlaq-015",
-    "dhikr-005",
     "akhlaq-016",
-    "dhikr-006",
     "akhlaq-017",
-    "dhikr-007",
     "akhlaq-018",
-    "dhikr-008",
     "akhlaq-019",
-    "dhikr-009",
     "akhlaq-020",
-    "dhikr-010",
     "akhlaq-021",
-    "dhikr-011",
     "dua-002",
-    "dhikr-012",
     "dua-003",
-    "dhikr-013",
     "akhlaq-022",
-    "dhikr-014",
     "akhlaq-023",
-    "dhikr-015",
-    "akhlaq-024"
+    "akhlaq-024",
+    "dhikr-001"
   ]
 }
